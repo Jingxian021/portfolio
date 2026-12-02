@@ -20,7 +20,7 @@ const RAILS_HIVEE = [
 /* ---------- 3. 视觉原子 ---------- */
 function SectionHead({ title, sub }) {
   return (
-    <header className="hv-shead">
+    <header className="hv-head">
       <h2>{title}</h2>
       {sub ? <p>{sub}</p> : null}
     </header>

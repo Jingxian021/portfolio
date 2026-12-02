@@ -7,14 +7,14 @@ export const copy = {
     posters: { en: 'Posters', zh: '海报' }
   },
   hero: {
-    role: { en: 'Multi-background Designer', zh: '跨领域设计师' },
+    role: { en: 'Multidisciplinary Designer', zh: '跨领域设计师' },
     name: 'Jessie Guan',
     lines: {
-      en: ['Designer', 'with', 'multi-background'],
+      en: ['Designer', 'with', 'multidisciplinary background'],
       zh: ['跨领域', '设计师']
     },
     lede: {
-      en: 'Hi there! I am Jessie, a multi-background designer, with various experiences. I believe design makes our daily life better, and each small step can build great work',
+      en: 'Hi there! I am Jessie, a multidisciplinary designer, with various experiences. I believe design makes our daily life better, and each small step can build great work',
       zh: '你好！我是Jessie，一个跨领域的设计师，有丰富经验。我坚信设计可以让我们更好地生活，每个小步骤都可以构建出伟大的作品。'
     },
     meta: {

@@ -26,7 +26,7 @@ const CFG = {
 
 const INK = '#141413'
 const BASE_BG = '#ffffff'
-const SHEET_BG = '#ecece8'
+const SHEET_BG = '#ffdb8dff'
 const FONT = '"Urbanist", Helvetica Neue, Arial, sans-serif'
 
 const VERT = `

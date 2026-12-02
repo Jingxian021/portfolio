@@ -27,7 +27,7 @@ export const robotCaseStudy = {
   category: 'Control Interface',
   tags: ['Robotics', 'toI', 'Research'],
 
-
+  
   hero,
   intro:
     'Today, main brands in manipulator, such as: UR / ABB, etc. has already solved the major problems in palletizing. However, it is still difficult between human operation and machines, resulting in low efficiency. To improve user experience, reduce mistakes, enhancing work efficiency, I’ve studied different robot manipulator interfaces and made the walk through by palletizing field.',
